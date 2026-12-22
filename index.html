@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Horsing Around</title>
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<canvas id="view" aria-label="3D horse in a meadow. Drag to orbit, scroll to zoom, click the horse to touch it."></canvas>
+<div id="loading" role="status">Saddling up…</div>
+<div class="ui" hidden>
+  <div class="views" role="group" aria-label="Camera view"></div>
+  <div class="coats" role="group" aria-label="Coat colour"></div>
+  <div class="dock">
+    <div class="gaits" role="group" aria-label="Gait"></div>
+    <div class="acts" role="group" aria-label="Actions"></div>
+  </div>
+  <p class="hint"><kbd>W</kbd><kbd>S</kbd> faster, slower <kbd>A</kbd><kbd>D</kbd> steer <span>· drag to orbit · scroll to zoom · click to pet</span></p>
+</div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

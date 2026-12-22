@@ -1,0 +1,28 @@
+:root { --ink: #2b2417; --paper: rgba(250, 245, 232, .84); --line: rgba(43, 36, 23, .16); --on: #2f4a2a; color-scheme: light; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #cfcbb6; color: var(--ink); font: 500 14px/1.3 "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+#view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+#view.drag { cursor: grabbing; } #view.pet { cursor: pointer; }
+#loading { position: fixed; inset: 0; display: grid; place-items: center; font-size: 18px; transition: opacity .5s; pointer-events: none; }
+.ui { position: fixed; inset: 0; pointer-events: none; }
+.ui > div, .dock > div { pointer-events: auto; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; min-height: 40px; padding: 0 14px; border-radius: 9px; white-space: nowrap; }
+button:hover { background: rgba(43, 36, 23, .08); }
+button:focus-visible { outline: 2px solid var(--on); outline-offset: 2px; }
+button[aria-pressed="true"] { background: var(--on); color: #fbf7ea; }
+.views, .gaits, .acts { display: flex; gap: 2px; padding: 4px; background: var(--paper); border: 1px solid var(--line); border-radius: 13px; }
+.views { position: absolute; top: 16px; left: 16px; }
+.views button { min-height: 34px; padding: 0 11px; }
+.coats { position: absolute; top: 16px; right: 16px; display: grid; gap: 8px; }
+.coats button { width: 40px; height: 40px; padding: 0; border-radius: 50%; border: 3px solid #faf5e8; box-shadow: 0 1px 4px rgba(43, 36, 23, .35); }
+.coats button[aria-pressed="true"] { outline: 3px solid var(--on); outline-offset: 1px; }
+.dock { position: absolute; left: 50%; bottom: 46px; transform: translateX(-50%); display: flex; gap: 10px; }
+.hint { position: absolute; left: 0; right: 0; bottom: 14px; margin: 0; text-align: center; font-size: 13px; color: #fbf7ea; text-shadow: 0 1px 3px rgba(0, 0, 0, .65); }
+kbd { font: inherit; font-size: 12px; padding: 1px 6px; margin: 0 2px 0 6px; border-radius: 4px; background: rgba(20, 16, 8, .45); }
+@media (max-width: 760px) {
+  .dock { flex-direction: column; align-items: center; gap: 6px; bottom: 14px; }
+  .hint { display: none; }
+  .dock button { padding: 0 11px; }
+  .views button { padding: 0 9px; font-size: 13px; }
+}

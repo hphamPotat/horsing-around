@@ -1,0 +1,23 @@
+{
+  "name": "horsing-around",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "bake": "tsx tools/bake.ts",
+    "check": "tsc --noEmit && tsx tools/check.ts",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/three": "^0.180.0",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vite": "^5.4.21"
+  }
+}
