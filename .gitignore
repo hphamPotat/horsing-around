@@ -1,2 +1,9 @@
 node_modules
 dist
+
+# Claude: share only the dev-server config, never local settings
+.claude/*
+!.claude/launch.json
+
+# secrets
+.env*
